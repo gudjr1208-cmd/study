@@ -1,0 +1,25 @@
+{
+  "name": "산업안전산업기사 기출 학습 앱",
+  "short_name": "산안산기 학습",
+  "description": "산업안전산업기사 필답형·작업형·필기 기출문제 학습, 챌린지 및 실시간 동기화 웹앱",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
